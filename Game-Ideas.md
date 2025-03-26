@@ -16,7 +16,7 @@ The balance point is treated as an extra mechanism instead of a physical conditi
 
 * It takes three continual attacks from the same side for the player to lose balance. Launching an attack from the other side set the balance point back to the center by 1 distance.
 * Basically, an illustration of the balance point will be |-|-|p|-|-| , after you deliver an attack with your left hand, it becomes |-|p|-|-|-|.
-* There could be different kinds of weapons. Lets say, a katana takes 4 times for you to lose balance while a large hammer only takes 2 strikes. Furthur more, the weapons serves as platforms where we can develop new ideas and mechanisms(like dash).
+* There could be different kinds of weapons. Lets say, a katana takes 4 times for you to lose balance while a large hammer only takes 2 strikes. Furthur more, the weapons serves as platforms where we can develop new ideas and mechanisms(like dash or blocking).
 * The enemies may also have a balance point. Hitting them by a given condition breaks their balance and your next attack will kill it.
 
 
