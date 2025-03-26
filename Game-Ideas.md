@@ -6,6 +6,9 @@
 * Fighting shifts the balance
 * Getting hit can shift the balance
 * Having the center of balance closer to the point of impact increases the damage 
+3.26
+* It takes three continual attacks from the same side for the player to lose balance. Launching an attack from the other side set the balance point back to the center by 1 distance.
+* Basically, an illustration of the balance point will be |-|-|-|*|-|-|-|
 
 ## [ ] Wang's Idea 
 * To get an ability first you have to lose your ability
